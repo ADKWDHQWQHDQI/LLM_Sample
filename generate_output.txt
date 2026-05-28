@@ -1,0 +1,177 @@
+=================================================================
+  MiniGPT Text Generator
+=================================================================
+
+  Loading checkpoint: c:\Users\sandeepk\Favorites\AGENT PRac\LLM Sample\checkpoints\best_model.pt
+[Tokenizer] Vocabulary size: 65
+[Tokenizer] Characters: 
+ !$&',-.3:;?ABCDEFG...
+  [Checkpoint] Loaded from c:\Users\sandeepk\Favorites\AGENT PRac\LLM Sample\checkpoints\best_model.pt (step=700, loss=2.0212)
+  Model: 3,204,929 parameters
+  Vocab: 65 characters
+
+=================================================================
+  PROMPT: "ROMEO:
+O, "
+=================================================================
+
+  --- Greedy (T=0) ---
+  the the stay the the stall the the the the heard
+The he he he his the the he the the the the the the the the the the the he heave
+The the the the he he heave the the the the he heave the the the the h
+  ... (500 chars total)
+
+  --- Conservative (T=0.5, k=5) ---
+  that the his seart me to to have the the the thee sheath.
+
+CARENCEO:
+That we the send with stant that the mute the sto that the the with heim.
+
+MENENIUS:
+The the shall we the the with the wast, the we
+  ... (500 chars total)
+
+  --- Balanced (T=0.8, k=10) ---
+  the to weat and your that hoppuce; be art was mut
+At not it my have at is boot marttleman
+And this will me off and that our that heerse,
+There fill their to the arearther
+And that agan the wentll, o's
+  ... (500 chars total)
+
+  --- Creative (T=1.2, k=40) ---
+  here mhy tew!
+
+BRUTO:
+Weich dard wh shen'd tence! I ancly gedvin!
+Cove whanoe he hoaver? I,-rightave
+Doloning, let, bive?
+
+CYARGO:
+I'll brow nimpony hichmisen
+Would: I' pre, Go, bed what franclucill; 
+  ... (500 chars total)
+
+=================================================================
+  PROMPT: "To be or not to be"
+=================================================================
+
+  --- Greedy (T=0) ---
+   the the the stall the the the the heard
+The he he have the the the the the the the he heard
+The the the the the the he heave the the the the he heave the the the the he heave
+The the the the he he he
+  ... (500 chars total)
+
+  --- Conservative (T=0.5, k=5) ---
+   the that morder the so me,
+A sing the the thour he sheath he the dath the weart
+And the so the his the well the the with martent,
+The me to the the the hand temple the murt on his and the the he heav
+  ... (500 chars total)
+
+  --- Balanced (T=0.8, k=10) ---
+  nd onger and your to they,
+Had servent you sevare mors his in his theng
+And he pay wers of whith this he this shallow!
+
+LOMERD ELED:
+Whis met was ind be the he maded
+So me havich at it the and, and to
+  ... (500 chars total)
+
+  --- Creative (T=1.2, k=40) ---
+   wray's yaver
+Fight: azer it woff, theing jeice:
+O wan, liive thopoces hut, ut of in she anlexith;
+An! hizer you; up recustrackus.
+
+MARNIUS:
+Shil wepelly; Melitienand is my forght
+Sehpliass coppatinsa
+  ... (500 chars total)
+
+=================================================================
+  PROMPT: "KING HENRY:
+"
+=================================================================
+
+  --- Greedy (T=0) ---
+  I lord the so the the stay the the the heard
+The the the the the the the the the the the the the the the the the the he heave
+The the the the he he heave the the the the he heave the the the the he he
+  ... (500 chars total)
+
+  --- Conservative (T=0.5, k=5) ---
+  That have that the make and the the he the him
+And the the the the sead of the he stat thim the heart.
+
+LOUCES:
+She the he me his well the well the the me so the heave,
+And the the with so mist the se
+  ... (500 chars total)
+
+  --- Balanced (T=0.8, k=10) ---
+  And the bete heves bengent have the thoughe to word.
+
+Provon:
+And you his buth lond. What wich that hener
+Is stome, all have be a this the he his and tough the do,
+Thave me be ant itt his the theim in
+  ... (500 chars total)
+
+  --- Creative (T=1.2, k=40) ---
+  Torriage Aecch unculvelifes, that us for plists;
+And nost mave wake Learr up jay berard,
+His silinuty, notvot junstricelyy.
+
+CLOLENCER:
+:
+As not, med satee pin malin
+This that which that mr not. Bkbol
+  ... (500 chars total)
+
+=================================================================
+  PROMPT: "First Citizen:
+Before we proceed"
+=================================================================
+
+  --- Greedy (T=0) ---
+   the the the the the he stall the the heard
+The the the the the he heave the the the the the the he heave
+The the the the he he heave the the the the he heave the the the the he heave
+The the the the 
+  ... (500 chars total)
+
+  --- Conservative (T=0.5, k=5) ---
+   the staing the me the shall weath his heard
+I his and the but the the the the st as with the so will
+To thy stay the the he he head be the ment the that to to the will.
+
+LOUCESTER:
+When whome stall w
+  ... (500 chars total)
+
+  --- Balanced (T=0.8, k=10) ---
+   and somer the we hon a can with to starne.
+
+SICINIUS:
+I shals, a and the be shall the to a be it a mitty hord;
+That is ancke the the arthom.
+
+KING RICHARD II:
+They deeat our made is thou bongut sonds
+  ... (500 chars total)
+
+  --- Creative (T=1.2, k=40) ---
+   with
+the, Firsto, like the heirre it us thy,
+And Madsmy him vheart ded akith, 'll in gy,
+Gebui-mand frid, bund had us I kam. whe worthen:
+Ind withrs, twithe quin the wo to nad banajencl! Yow,
+Will is
+  ... (500 chars total)
+
+=================================================================
+  Generation complete!
+=================================================================
